@@ -1,0 +1,70 @@
+.react-calendar {
+  width: 100%;
+  max-width: 500px;
+  background: #0f172a;
+  border: none;
+  border-radius: 25px;
+  padding: 20px;
+  color: white;
+  font-family: sans-serif;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.react-calendar__navigation {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.react-calendar__navigation button {
+  color: white;
+  min-width: 44px;
+  background: none;
+  font-size: 18px;
+  margin-top: 8px;
+  border: none;
+}
+
+.react-calendar__navigation button:hover {
+  background-color: #1e293b;
+  border-radius: 12px;
+}
+
+.react-calendar__month-view__weekdays {
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: #94a3b8;
+}
+
+.react-calendar__tile {
+  background: none;
+  border-radius: 14px;
+  padding: 14px 10px;
+  color: white;
+  transition: 0.3s;
+}
+
+.react-calendar__tile:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.react-calendar__tile--active {
+  background: #3b82f6 !important;
+  color: white;
+}
+
+.react-calendar__tile--now {
+  background: #22c55e !important;
+  color: white;
+}
+
+.react-calendar__month-view__days__day--weekend {
+  color: #f87171;
+}
+.highlight {
+  background: #facc15 !important;
+  color: black !important;
+  border-radius: 12px;
+  font-weight: bold;
+}
